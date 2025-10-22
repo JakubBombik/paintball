@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Najlepsze pole paintballowe w Łodzi. Organizujemy imprezy firmowe, wieczory kawalerskie i gry otwarte. Poczuj adrenalinę i zarezerwuj termin już dziś!" />
+    <meta name="keywords" content="paintball łódź, paintball, łódź, poligon paintballowy, imprezy firmowe, wieczory kawalerskie, adrenalina, rozrywka łódź" />
+    
+    <title>Paintball Łódź</title>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Paintball Łódź",
+      "description": "Profesjonalny poligon paintballowy w Łodzi. Oferujemy gry otwarte, imprezy firmowe, wieczory kawalerskie i niezapomniane emocje.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Letniskowa",
+        "addressLocality": "Konstantyna",
+        "postalCode": "95-054",
+        "addressCountry": "PL"
+      },
+      "telephone": "+48-509-388-233",
+      "email": "kontakt@poligonpaintball.pl",
+      "url": "https://paintball-lodz.pl",
+      "priceRange": "$$",
+      "openingHours": "Mo-Su 10:00-22:00"
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#a8e063', // Lime green
+              'brand-dark': '#111111',
+              'brand-medium': '#1a1a1a',
+              'brand-light': '#f5f5f5',
+              'brand-secondary-text': '#aaaaaa',
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              heading: ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            h1, h2, h3, h4, h5, h6 {
+                @apply font-heading;
+            }
+            a {
+                @apply transition-colors duration-300;
+            }
+            a:hover {
+                color: #a8e063; /* brand-primary */
+            }
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-dark text-brand-light font-sans">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
